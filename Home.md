@@ -43,8 +43,8 @@ After bumping the version in `setup.py`:
 
 ```sh
 git add setup.py README.md pyproject.toml
-git commit -m "Release v0.1.1"
-git tag v0.1.1
+git commit -m "Release v0.2"
+git tag v0.2
 git push origin main --tags
 ```
 
