@@ -1,5 +1,16 @@
 Welcome to the dotz wiki!
 
+### Tagging a Release
+
+After bumping the version in `dotz.py`:
+
+```sh
+git add setup.py README.md pyproject.toml
+git commit -m "Release v0.2"
+git tag v0.2
+git push origin main --tags
+```
+
 ## Release to PyPI
 
 Use these steps to build a release and upload it to PyPI.
@@ -35,17 +46,6 @@ python -m pip install --index-url https://test.pypi.org/simple/ --extra-index-ur
 
 # upload to PyPI
 python -m twine upload dist/*
-```
-
-### Tagging a Release
-
-After bumping the version in `setup.py`:
-
-```sh
-git add setup.py README.md pyproject.toml
-git commit -m "Release v0.2"
-git tag v0.2
-git push origin main --tags
 ```
 
 ### PyPI Credentials
