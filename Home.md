@@ -5,7 +5,7 @@ Welcome to the dotz wiki!
 After bumping the version in `dotz.py`:
 
 ```sh
-git commit -aSm "Release v0.2"
+git commit -aS -m "Release v0.2"
 git tag -s v0.2
 git push origin main --tags
 ```
