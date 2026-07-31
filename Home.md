@@ -1,6 +1,8 @@
 Welcome to the dotz wiki!
 
-### Tagging a Release
+# Release process
+
+## Tagging a Release
 
 After bumping the version in `dotz.py`:
 
