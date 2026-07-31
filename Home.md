@@ -5,9 +5,8 @@ Welcome to the dotz wiki!
 After bumping the version in `dotz.py`:
 
 ```sh
-git add setup.py README.md pyproject.toml
-git commit -m "Release v0.2"
-git tag v0.2
+git commit -aSm "Release v0.2"
+git tag -s v0.2
 git push origin main --tags
 ```
 
