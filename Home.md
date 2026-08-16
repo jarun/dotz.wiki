@@ -43,7 +43,7 @@ python -m twine check dist/*
 python -m twine upload --repository testpypi dist/*
 
 # test install from TestPyPI
-python -m pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple dot
+python -m pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple dotz
 
 # upload to PyPI
 python -m twine upload dist/*
