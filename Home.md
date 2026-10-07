@@ -5,11 +5,12 @@ Welcome to the dotz wiki!
 ## Tagging a Release
 
 - Bump the version in `dotz.py`.
-- Add the release tag
+- Commit, add the release tag and push to main.
 
 ```sh
 git commit -aS -m "Release v0.2"
 git tag -s v0.2
+git push origin main
 git push origin main --tags
 ```
 
